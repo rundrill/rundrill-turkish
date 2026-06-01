@@ -1,0 +1,19 @@
+{
+  "name": "rundrill-turkish",
+  "displayName": "RunDrill Turkish",
+  "version": "0.1.0",
+  "description": "Turkish coach — drills, progress, and mistake memory, inside your AI agent.",
+  "author": {
+    "name": "RunDrill",
+    "email": "hello@rundrill.com"
+  },
+  "homepage": "https://rundrill.com",
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "rundrill",
+    "course",
+    "coach",
+    "drills",
+    "turkish"
+  ]
+}
